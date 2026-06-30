@@ -345,4 +345,4 @@ These are the API areas that actually shifted across this range, and how LuckyHo
 
 ## License
 
-Choose a license (e.g. MIT) and add it here.
+Copyright (c) 2026 ReuwDev. All Rights Reserved.
